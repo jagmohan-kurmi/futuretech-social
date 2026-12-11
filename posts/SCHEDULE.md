@@ -65,3 +65,4 @@ Queue remaining: 10.
 - 2026-12-04: queue scheduled 2026-12-29_Reviews_Kaise_Badhayein_Aur_Jawab_Dein (IG/FB/GBP, 29 Dec 2 PM IST). Remaining in queue: 5.
 - 2026-12-08: queue scheduled 2027-01-05_Website_5_Minute_Check (IG/FB/GBP, 5 Jan 2 PM IST). Remaining in queue: 4.
 - 2026-12-10: queue scheduled 2027-01-07_Notebook_Se_Software_Tak_Udhaar_Billing (IG/FB/GBP, 7 Jan 2 PM IST). Remaining in queue: 3.
+- 2026-12-11: queue scheduled 2027-01-12_Local_SEO_30_Din_Checklist (IG/FB/GBP, 12 Jan 2 PM IST; uploads retried after temporary server 520/525 errors). Remaining in queue: 2.
